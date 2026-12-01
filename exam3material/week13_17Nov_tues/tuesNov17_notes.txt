@@ -3,7 +3,8 @@ HW 10 due tonight
 
 Exam 3 is Thursday, November 19
 
-Drake and Rachel have an Exam 3 review session Wednesday, November 18 from 1:00-3:20 pm in DUE 1118
+Drake and Rachel have an Exam 3 review session:
+    Wednesday, November 18 from 1:00-3:20 pm in DUE 1118
 
 //////////////////////////////
 
@@ -17,7 +18,11 @@ Today:
 Reminder: loop invariant(s)
 
 //what do we need here?
+<<<<<<< HEAD
 prove the invariants all hold before the loop begins
+=======
+//prove the invariants all hold here (before loop begins)
+>>>>>>> 162bb8ba48a19312141e38d627fb7fbb493c15de
 
 while (condition) {
     Invariant(
@@ -28,6 +33,7 @@ while (condition) {
     )
 
     //what can we to do here?
+<<<<<<< HEAD
     assume invariants are true and list them as a premise.
 
     //what do we need to do here?
@@ -37,6 +43,18 @@ while (condition) {
 //how to prove the postcondition?
 !(condition) // we aren't in the condition anymore so it is false
 list each invariant all as premises
+=======
+    //list each invariant as a premise
+
+    //what do we need to do here?
+    //prove that each invariant is true here (at the end of the iteration)
+}
+
+//how to prove the postcondition?
+!(condition)
+each invariant (all as premises)
+
+>>>>>>> 162bb8ba48a19312141e38d627fb7fbb493c15de
 
 ////////////////////////
 
@@ -85,6 +103,7 @@ Topics:
 - Programming logic, including:
     - assumes and asserts
     - Subst and Algebra
+<<<<<<< HEAD
     
         m ( claim that is being rewrittten ) 
         n ( LHS == RHS ) 
@@ -94,9 +113,22 @@ Topics:
         Subst_<(n,m), rewriting the claim by replacing all LHS by RHS (pointing at side being replaced)
         Subst_>(n,m), rewriting claim by replacing all RHS with LHS,
 
+=======
+
+        m (claim that I'm rewriting)
+        n ( LHS == RHS )
+
+        Subst_<(n, m) rewriting the claim by replacing all LHS with RHS
+        Subst_>(n, m) rewriting the claim by replacing all RHS with LHS
+
+        5 > 0 by Algebra
+>>>>>>> 162bb8ba48a19312141e38d627fb7fbb493c15de
     - Verifying programs with:
         - Variable assignments/expressions/updates
         - If/else statements
+            claim1 V claim2 by Premise
+                just need claim1 from if
+                and claim2 from else
         - Functions (plus recursive functions and calling functions)
         - Loops
     - Function contracts (meaning of preconditions/postconditions)
